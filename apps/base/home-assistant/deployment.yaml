@@ -18,7 +18,7 @@ spec:
     spec:
       initContainers:
         - name: install-hacs
-          image: alpine:3.24
+          image: alpine:3.25
           command:
             - sh
             - -c
@@ -57,7 +57,7 @@ spec:
               mountPath: /config
       containers:
         - name: home-assistant
-          image: homeassistant/home-assistant:2026.11
+          image: homeassistant/home-assistant:2026.12
           ports:
             - containerPort: 8123
           env:
